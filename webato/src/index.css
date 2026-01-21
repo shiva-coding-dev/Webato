@@ -1,0 +1,12 @@
+@import "tailwindcss";
+
+@font-face {
+  font-family: 'Ringbearer';
+  src: url('/fonts/ringbearer.ttf') format('truetype');
+  font-weight: normal;
+  font-style: normal;
+}
+
+.font-ringbearer {
+  font-family: 'Ringbearer', sans-serif;
+}
