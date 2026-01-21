@@ -1,4 +1,14 @@
+@import url('https://fonts.googleapis.com/css2?family=Dancing+Script:wght@400;500;600;700&family=Roboto:wght@300;400;500;700&display=swap');
 @import "tailwindcss";
+
+@theme {
+  --font-dancing: 'Dancing Script', cursive;
+  --font-roboto: 'Roboto', sans-serif;
+}
+
+html {
+  scroll-behavior: smooth;
+}
 
 @font-face {
   font-family: 'Ringbearer';

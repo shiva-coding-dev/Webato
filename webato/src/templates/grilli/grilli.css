@@ -1,0 +1,79 @@
+.slider {
+  overflow: hidden;
+  width: 100vw;
+  height: 100vh;
+  position: relative;
+}
+
+.slider .slide {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background-size: cover;
+  background-position: center;
+  animation: slider 12.5s infinite;
+}
+
+.slider .slide:nth-child(1) {
+  background-image: url("/templates/grilli/assets/sliderimg1.png");
+  animation-delay: 0s;
+}
+
+.slider .slide:nth-child(2) {
+  background-image: url("/templates/grilli/assets/sliderimg2.jpg");
+  animation-delay: -2.5s;
+}
+
+.slider .slide:nth-child(3) {
+  background-image: url("/templates/grilli/assets/sliderimg3.jpg");
+  animation-delay: -5s;
+}
+
+.slider .slide:nth-child(4) {
+  background-image: url("/templates/grilli/assets/sliderimg4.jpg");
+  animation-delay: -7.5s;
+}
+
+.slider .slide:nth-child(5) {
+  background-image: url("/templates/grilli/assets/sliderimg5.jpg");
+  animation-delay: -10s;
+}
+
+@keyframes slider {
+
+  0%,
+  16%,
+  100% {
+    transform: translateX(0);
+    animation-timing-function: ease;
+  }
+
+  20% {
+    transform: translateX(-100%);
+    animation-timing-function: step-end;
+  }
+
+  96% {
+    transform: translateX(100%);
+    animation-timing-function: ease;
+  }
+}
+
+.dark-bg::before {
+  content: "";
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background-color: rgba(0,
+      0,
+      0,
+      0.7);
+}
+
+.swiper-pagination-bullet-active {
+  background: wheat !important;
+}

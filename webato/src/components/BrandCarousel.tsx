@@ -7,6 +7,7 @@ interface Logo {
     id: number;
     name: string;
     src: string;
+    link?: string;
 }
 
 interface LogoColumnProps {
@@ -56,15 +57,31 @@ function LogoColumn({ logos, columnIndex, currentTime }: LogoColumnProps) {
                     }}
                 >
                     {/* Using text fallback for logos if images fail, or SVG placeholders */}
-                    <div className="flex flex-col items-center justify-center grayscale hover:grayscale-0 transition-all duration-300 opacity-60 hover:opacity-100">
-                        {currentLogo.src ? (
-                            <img
-                                src={currentLogo.src}
-                                alt={currentLogo.name}
-                                className="max-w-full max-h-full object-contain"
-                            />
+                    <div className="flex flex-col items-center justify-center grayscale hover:grayscale-0 transition-all duration-300 opacity-60 hover:opacity-100 pointer-events-auto">
+                        {currentLogo.link ? (
+                            <a href={currentLogo.link} target="_blank" rel="noopener noreferrer" className="block w-full h-full">
+                                {currentLogo.src ? (
+                                    <img
+                                        src={currentLogo.src}
+                                        alt={currentLogo.name}
+                                        className="max-w-full max-h-full object-contain cursor-pointer"
+                                    />
+                                ) : (
+                                    <div className="text-xl font-bold text-gray-400 border-2 border-dashed border-gray-300 p-2 rounded cursor-pointer">{currentLogo.name}</div>
+                                )}
+                            </a>
                         ) : (
-                            <div className="text-xl font-bold text-gray-400 border-2 border-dashed border-gray-300 p-2 rounded">{currentLogo.name}</div>
+                            <>
+                                {currentLogo.src ? (
+                                    <img
+                                        src={currentLogo.src}
+                                        alt={currentLogo.name}
+                                        className="max-w-full max-h-full object-contain"
+                                    />
+                                ) : (
+                                    <div className="text-xl font-bold text-gray-400 border-2 border-dashed border-gray-300 p-2 rounded">{currentLogo.name}</div>
+                                )}
+                            </>
                         )}
                     </div>
                 </motion.div>

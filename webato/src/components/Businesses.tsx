@@ -3,8 +3,11 @@ import { motion } from "framer-motion";
 import { ArrowRight, Utensils, GraduationCap, Globe } from "lucide-react";
 import { Button } from "@/components/ui/button";
 
+import { useNavigate } from "react-router-dom";
+
 function Businesses() {
     const [hovered, setHovered] = useState<"restaurants" | "education" | "hotels" | null>(null);
+    const navigate = useNavigate();
 
     const getFlexValue = (section: "restaurants" | "education" | "hotels") => {
         if (!hovered) return 1; // Default: 33% each
@@ -22,6 +25,7 @@ function Businesses() {
                 onHoverEnd={() => setHovered(null)}
                 animate={{ flex: getFlexValue("restaurants") }}
                 transition={{ type: "spring", stiffness: 200, damping: 25 }}
+                onClick={() => navigate("/restaurants")}
             >
                 <div className="absolute inset-0 bg-orange-50/50 opacity-0 group-hover:opacity-100 transition-opacity duration-500" />
 
@@ -52,7 +56,7 @@ function Businesses() {
                         <Button
                             className="bg-black text-white hover:bg-gray-800 rounded-full md:px-8 md:py-6 group-hover:scale-105 transition-transform duration-300"
                         >
-                            Explore <ArrowRight className="ml-2 w-4 h-4" />
+                            View All Templates <ArrowRight className="ml-2 w-4 h-4" />
                         </Button>
                     </motion.div>
                 </div>

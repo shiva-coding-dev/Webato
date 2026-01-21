@@ -4,7 +4,11 @@ function Footer() {
             <div className="container mx-auto px-4">
                 <div className="flex flex-col md:flex-row justify-between items-center gap-6">
                     <div className="flex items-center gap-2">
-                        <div className="h-6 w-6 rounded-md bg-black" />
+                        <img
+                            src="/assets/webato_logo.jpg"
+                            alt="Webato"
+                            className="h-8 w-auto object-contain"
+                        />
                         <span className="text-xl font-bold tracking-tight text-black">Webato</span>
                     </div>
 
