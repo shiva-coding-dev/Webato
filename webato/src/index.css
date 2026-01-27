@@ -4,6 +4,19 @@
 @theme {
   --font-dancing: 'Dancing Script', cursive;
   --font-roboto: 'Roboto', sans-serif;
+
+  /* Texora Colors */
+  --color-primary: #f5f3f3;
+  --color-headingColor: #2e2e2e;
+  --color-cartNumBg: #e80013;
+  --color-textColor: #515151;
+  --color-cardOverlay: rgba(256, 256, 256, 0.4);
+  --color-btnOverlay: rgba(255, 255, 255, 0.8);
+  --color-lightGray: #9ca0ab;
+  --color-containerbg: rgba(255, 131, 0, 0.04);
+  --color-cartBg: #282a2c;
+  --color-cartItem: #2e3033;
+  --color-cartTotal: #343739;
 }
 
 html {
