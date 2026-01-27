@@ -4,7 +4,7 @@ import { RestaurantsPage } from "@/pages/RestaurantsPage"
 import { AboutPage } from "@/pages/AboutPage"
 import { ContactPage } from "@/pages/ContactPage"
 import GrilliHome from "@/templates/grilli/GrilliHome"
-import TexoraEntry from "@/templates/texora/TexoraEntry"
+import VelloraEntry from "@/templates/vellora/VelloraEntry"
 
 function App() {
   return (
@@ -14,7 +14,7 @@ function App() {
       <Route path="/about" element={<AboutPage />} />
       <Route path="/contact" element={<ContactPage />} />
       <Route path="/templates/grilli" element={<GrilliHome />} />
-      <Route path="/templates/texora/*" element={<TexoraEntry />} />
+      <Route path="/templates/vellora/*" element={<VelloraEntry />} />
     </Routes>
   )
 }

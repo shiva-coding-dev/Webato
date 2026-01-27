@@ -3,8 +3,8 @@ import { Link } from "react-router-dom";
 import { motion } from "framer-motion";
 import { MdShoppingBasket, MdAddShoppingCart, MdFastfood } from "react-icons/md";
 
-import { Categories, mockFoodItems, showcaseData } from "./TexoraData";
-import type { FoodItem } from "./TexoraData";
+import { Categories, mockFoodItems, showcaseData } from "./VelloraData";
+import type { FoodItem } from "./VelloraData";
 
 // Assets (imported here to export for Data if needed, or just used here)
 import Avatar from "./img/avatar.png";
@@ -18,9 +18,9 @@ const Header = () => {
         <header className="fixed top-0 left-0 z-50 w-full p-3 px-4 md:p-6 md:px-16 bg-white/30 backdrop-blur-md shadow-sm transition-all duration-300">
             {/* Desktop & Tablet */}
             <div className="hidden md:flex w-full h-full items-center justify-between">
-                <Link to={"/templates/texora"} className="flex items-center gap-2">
+                <Link to={"/templates/vellora"} className="flex items-center gap-2">
                     <img src={Logo} className="w-10 object-cover" alt="logo" />
-                    <p className="text-headingColor text-xl font-bold tracking-wide">Texora</p>
+                    <p className="text-headingColor text-xl font-bold tracking-wide">Vellora</p>
                 </Link>
 
                 <div className="flex items-center gap-8">
@@ -52,9 +52,9 @@ const Header = () => {
 
             {/* Mobile */}
             <div className="flex items-center justify-between md:hidden w-full h-full">
-                <Link to={"/templates/texora"} className="flex items-center gap-2">
+                <Link to={"/templates/vellora"} className="flex items-center gap-2">
                     <img src={Logo} className="w-8 object-cover" alt="logo" />
-                    <p className="text-headingColor text-xl font-bold">Texora</p>
+                    <p className="text-headingColor text-xl font-bold">Vellora</p>
                 </Link>
                 <div className="flex items-center gap-4">
                     <div className="relative flex items-center justify-center">
@@ -230,9 +230,9 @@ const Footer = () => {
         <footer className="w-full p-8 bg-white border-t border-gray-100 flex flex-col md:flex-row items-center justify-between gap-4">
             <div className="flex items-center gap-2">
                 <img src={Logo} className="w-8" alt="logo" />
-                <p className="text-headingColor text-lg font-bold">Texora</p>
+                <p className="text-headingColor text-lg font-bold">Vellora</p>
             </div>
-            <p className="text-sm text-gray-500 text-center">© 2025 Texora. Made with Webato.</p>
+            <p className="text-sm text-gray-500 text-center">© 2025 Vellora. Made with Webato.</p>
             <div className="flex gap-4">
                 <p className="text-sm text-gray-500 cursor-pointer hover:text-headingColor">Privacy Policy</p>
                 <p className="text-sm text-gray-500 cursor-pointer hover:text-headingColor">Terms of Service</p>
@@ -241,7 +241,7 @@ const Footer = () => {
     )
 }
 
-const TexoraHome = () => {
+const VelloraHome = () => {
     return (
         <div className="w-full min-h-screen flex flex-col bg-slate-50 font-sans overflow-x-hidden">
             <Header />
@@ -254,4 +254,4 @@ const TexoraHome = () => {
     );
 };
 
-export default TexoraHome;
+export default VelloraHome;
