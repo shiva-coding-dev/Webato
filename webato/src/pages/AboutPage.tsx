@@ -64,9 +64,10 @@ export function AboutPage() {
                         >
                             {/* Abstract Illustration Placeholder */}
                             <div className="absolute inset-0 bg-[radial-gradient(circle_at_center,_var(--tw-gradient-stops))] from-white via-gray-50 to-gray-100" />
-                            <div className="w-32 h-32 border-4 border-black rounded-full flex items-center justify-center z-10">
+                            <img src="/assets/webato_logo.jpg" alt="Webato Logo" className="w-full h-full object-cover" />
+                            {/* <div className="w-32 h-32 border-4 border-black rounded-full flex items-center justify-center z-10">
                                 <span className="text-4xl font-bold">W</span>
-                            </div>
+                            </div> */}
                         </motion.div>
                     </div>
 
