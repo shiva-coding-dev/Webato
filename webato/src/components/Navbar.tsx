@@ -14,7 +14,7 @@ export function Navbar({ className }: { className?: string }) {
                 {/* Logo Section */}
                 <div className="flex items-center gap-2">
                     <img
-                        src="/assets/webato_logo.jpg"
+                        src="/assets/webato_.jpg"
                         alt="Webato"
                         className="h-10 w-auto object-contain"
                     />

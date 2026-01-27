@@ -26,7 +26,7 @@ function Hero() {
             <div className="container mx-auto px-4 relative z-10">
                 <div className="flex gap-8 py-20 lg:py-32 items-center justify-center flex-col">
                     <div className="flex gap-4 flex-col items-center">
-                        <h1 className="text-5xl sm:text-6xl md:text-8xl font-light tracking-tighter text-center text-black font-ringbearer" style={{ transform: "scaleY(1.2)" }}>
+                        <h1 className="text-5xl sm:text-6xl md:text-8xl font-light tracking-tighter text-center text-black" style={{ transform: "scaleY(1.1)" }}>
                             Webato
                         </h1>
                         <div className="text-4xl md:text-6xl max-w-4xl tracking-tighter text-center font-normal text-black flex flex-col md:flex-row items-center justify-center gap-2 md:gap-3">
