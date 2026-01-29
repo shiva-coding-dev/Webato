@@ -3,56 +3,79 @@ import { useNavigate } from "react-router-dom";
 import { ArrowUpRight } from "lucide-react";
 
 interface Template {
-    id: number;
+    id: string | number;
     title: string;
     category: string;
     image: string;
+    description?: string;
+    price?: string;
+    rating?: number;
     link?: string;
     isReal?: boolean;
 }
 
 const templates: Template[] = [
     {
-        id: 1,
+        id: "luxoria",
         title: "Luxoria",
-        category: "Luxury Resort",
-        image: "https://images.unsplash.com/photo-1566073771259-6a8506099945?q=80&w=2940&auto=format&fit=crop",
+        image: "https://images.unsplash.com/photo-1542314831-068cd1dbfeeb?ixlib=rb-4.0.3&auto=format&fit=crop&w=1740&q=80",
+        description: "Luxury resort template with elegant typography and spacious layout.",
+        price: "$49",
+        category: "Resort",
+        rating: 5,
         link: "/templates/luxoria",
         isReal: true
     },
     {
-        id: 2,
+        id: "urban-stay",
         title: "Urban Stay",
+        image: "https://images.unsplash.com/photo-1445019980597-93fa8acb246c?ixlib=rb-4.0.3&auto=format&fit=crop&w=2074&q=80",
+        description: "Modern, city-centric template for business hotels and urban lofts.",
+        price: "$59",
         category: "City Hotel",
-        image: "https://images.unsplash.com/photo-1582719478250-c89cae4dc85b?q=80&w=2940&auto=format&fit=crop",
+        rating: 4.8,
+        link: "/templates/urban-stay",
+        isReal: true
+    },
+    {
+        id: "coastal",
+        title: "Coastal",
+        image: "https://images.unsplash.com/photo-1519451241324-20b4ea2c4220?ixlib=rb-4.0.3&auto=format&fit=crop&w=1740&q=80",
+        description: "Breezy, seaside template perfect for beach houses and vacation rentals.",
+        price: "$39",
+        category: "Vacation",
+        rating: 4.6,
+        link: "#",
         isReal: false
     },
     {
-        id: 3,
-        title: "Vista",
-        category: "Boutique",
-        image: "https://images.unsplash.com/photo-1571896349842-68cfd4f9d426?q=80&w=2940&auto=format&fit=crop",
-        isReal: false
-    },
-    {
-        id: 4,
+        id: "oasis",
         title: "Oasis",
         category: "Spa & Wellness",
         image: "https://images.unsplash.com/photo-1571003123894-1f0594d2b5d9?q=80&w=2849&auto=format&fit=crop",
+        description: "A serene template for spa resorts and wellness retreats.",
+        price: "$45",
+        rating: 4.7,
         isReal: false
     },
     {
-        id: 5,
+        id: "nimbus",
         title: "Nimbus",
         category: "Modern Suites",
         image: "https://images.unsplash.com/photo-1590490360182-c33d57733427?q=80&w=2774&auto=format&fit=crop",
+        description: "Sleek and contemporary suites for the modern traveler.",
+        price: "$55",
+        rating: 4.5,
         isReal: false
     },
     {
-        id: 6,
+        id: "haven",
         title: "Haven",
         category: "Eco Lodge",
         image: "https://images.unsplash.com/photo-1445019980597-93fa8acb246c?q=80&w=2948&auto=format&fit=crop",
+        description: "Sustainable and eco-friendly lodges nestled in nature.",
+        price: "$42",
+        rating: 4.9,
         isReal: false
     },
 ];

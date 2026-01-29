@@ -25,9 +25,9 @@ function Hero() {
         <div className="w-full bg-transparent relative overflow-hidden">
             <div className="container mx-auto px-4 relative z-10">
                 <div className="flex gap-8 py-20 lg:py-32 items-center justify-center flex-col">
-                    <div className="flex gap-4 flex-col items-center">
+                    <div className="flex gap- flex-col items-center">
                         <img
-                            src="/assets/webatoNameLogo.png"
+                            src="/assets/whiteLogo.png"
                             alt="Webato"
                             className="h-50 w-auto object-contain"
                         />

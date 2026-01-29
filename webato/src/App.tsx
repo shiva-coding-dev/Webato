@@ -7,6 +7,7 @@ import { HotelsPage } from "@/pages/HotelsPage"
 import GrilliHome from "@/templates/grilli/GrilliHome"
 import VelloraEntry from "@/templates/vellora/VelloraEntry"
 import LuxoriaHome from "@/templates/luxoria/LuxoriaHome"
+import UrbanStayHome from "@/templates/urban-stay/UrbanStayHome"
 
 function App() {
   return (
@@ -16,9 +17,13 @@ function App() {
       <Route path="/hotels" element={<HotelsPage />} />
       <Route path="/about" element={<AboutPage />} />
       <Route path="/contact" element={<ContactPage />} />
+
+
+      {/* Templates */}
       <Route path="/templates/grilli" element={<GrilliHome />} />
-      <Route path="/templates/vellora/*" element={<VelloraEntry />} />
+      <Route path="/templates/vellora" element={<VelloraEntry />} />
       <Route path="/templates/luxoria" element={<LuxoriaHome />} />
+      <Route path="/templates/urban-stay" element={<UrbanStayHome />} />
     </Routes>
   )
 }
