@@ -3,6 +3,7 @@ import { WebatoHome } from "@/pages/WebatoHome"
 import { RestaurantsPage } from "@/pages/RestaurantsPage"
 import { AboutPage } from "@/pages/AboutPage"
 import { ContactPage } from "@/pages/ContactPage"
+import { HotelsPage } from "@/pages/HotelsPage"
 import GrilliHome from "@/templates/grilli/GrilliHome"
 import VelloraEntry from "@/templates/vellora/VelloraEntry"
 
@@ -11,6 +12,7 @@ function App() {
     <Routes>
       <Route path="/" element={<WebatoHome />} />
       <Route path="/restaurants" element={<RestaurantsPage />} />
+      <Route path="/hotels" element={<HotelsPage />} />
       <Route path="/about" element={<AboutPage />} />
       <Route path="/contact" element={<ContactPage />} />
       <Route path="/templates/grilli" element={<GrilliHome />} />
