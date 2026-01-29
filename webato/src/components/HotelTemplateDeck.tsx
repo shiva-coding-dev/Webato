@@ -1,4 +1,5 @@
 import { motion } from "framer-motion";
+import { useNavigate } from "react-router-dom";
 import { ArrowUpRight } from "lucide-react";
 
 interface Template {
@@ -16,7 +17,8 @@ const templates: Template[] = [
         title: "Luxoria",
         category: "Luxury Resort",
         image: "https://images.unsplash.com/photo-1566073771259-6a8506099945?q=80&w=2940&auto=format&fit=crop",
-        isReal: false
+        link: "/templates/luxoria",
+        isReal: true
     },
     {
         id: 2,
@@ -56,6 +58,8 @@ const templates: Template[] = [
 ];
 
 function HotelTemplateDeck() {
+    const navigate = useNavigate();
+
     return (
         <div className="w-full bg-transparent py-24" id="hotel-templates">
             <div className="container mx-auto px-4">
@@ -77,6 +81,11 @@ function HotelTemplateDeck() {
                             initial={{ opacity: 0, y: 20 }}
                             whileInView={{ opacity: 1, y: 0 }}
                             viewport={{ once: true }}
+                            onClick={() => {
+                                if (template.link) {
+                                    navigate(template.link);
+                                }
+                            }}
                         >
                             {/* Image Background */}
                             <div className="absolute inset-0">

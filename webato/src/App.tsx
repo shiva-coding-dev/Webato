@@ -6,6 +6,7 @@ import { ContactPage } from "@/pages/ContactPage"
 import { HotelsPage } from "@/pages/HotelsPage"
 import GrilliHome from "@/templates/grilli/GrilliHome"
 import VelloraEntry from "@/templates/vellora/VelloraEntry"
+import LuxoriaHome from "@/templates/luxoria/LuxoriaHome"
 
 function App() {
   return (
@@ -17,6 +18,7 @@ function App() {
       <Route path="/contact" element={<ContactPage />} />
       <Route path="/templates/grilli" element={<GrilliHome />} />
       <Route path="/templates/vellora/*" element={<VelloraEntry />} />
+      <Route path="/templates/luxoria" element={<LuxoriaHome />} />
     </Routes>
   )
 }
