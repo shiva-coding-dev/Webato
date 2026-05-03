@@ -42,7 +42,7 @@ export function Navbar({ className }: { className?: string }) {
                                 />
                                 <ProductItem
                                     title="Hotels"
-                                    href="#"
+                                    href="/hotels"
                                     src="https://images.unsplash.com/photo-1566073771259-6a8506099945?width=140&height=70&fit=crop"
                                     description="Booking engines for luxury stays."
                                 />

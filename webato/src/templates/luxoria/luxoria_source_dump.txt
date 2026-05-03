@@ -1,0 +1,751 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="icon" type="image/png" sizes="32x32" href="./images/favicon.png">
+    <link href="https://fonts.googleapis.com/css2?family=Muli:wght@300;400&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="css/base-style.css">
+    <link rel="stylesheet" href="css/navigations.css">
+    <link rel="stylesheet" href="css/header.css">
+    <link rel="stylesheet" href="css/index.css">
+    <title>Delight Hotels | Home </title>
+</head>
+<body>
+
+    <section id="main-wrapper">
+      <header class="home-header">
+        <img
+          src="images/landingImage.jpg"
+          class="home-image"
+          alt="home image"
+        />
+        <div class="nav-container">
+          <div id="nav-wrapper">
+
+          <nav>
+            <a class="navbar_brand" href="index.html">
+              <img
+                class="site-logo"
+                src="images/Delight_Hotels.svg"
+                width="194"
+                height="44"
+                alt="site logo"
+              />
+            </a>
+            <div class="hamburger">
+              <div class="line"></div>
+              <div class="line"></div>
+              <div class="line"></div>
+            </div>
+            <ul class="link_container">
+              <li>
+                <a href="rooms.html">Rooms</a>
+              </li>
+              <li>
+                <a href="facility.html">Facilities</a>
+              </li>
+              <li>
+                <a href="contact.html">Contact</a>
+              </li>
+              <button type="button" class="book-btn">
+                <a href="https://timbu.com/"> Book now</a>
+              </button>
+            </ul>
+          </nav>
+          </div>
+        </div>
+
+    </header>
+        <section class="center-text">
+            <p>Welcome to Delight Hotels</p>
+            <p>Our Hotel and Resorts remain stylish, modern, and elegant. We offer hospitable services and we help to make travelling easy with our serene environment,
+            tasty meals, unique activities, nature and hospitality.</p>
+            <a href="https://timbu.com/"> <button>Book Now</button></a>
+        </section>
+         <!-- end of first-container by daze -->
+
+        <!-- HOTEL INFO SECTIONS -->
+        <section id="home-wrapper">
+
+         <div class="info-container">
+             
+          <section class="home-grid">
+            <div class="home-grid__img">
+                <img src="images/History.jpg" alt="Accommodation">
+            </div>
+            <div class="home-grid__text">
+              <p class="info__text--smallTitle">
+                DELIGHT HOTELS
+              </p>
+              <p class="info__text--bigTitle">
+                Our History
+              </p>
+                <p>
+                  Travelers throughout the world have always sought hospitable places to rest and eat. Although modern hotels feature conveniences such as televisions, en-suite showers and minibars, they fulfill the same purpose as ancient inns and boarding houses. The history of hotel and restaurant management goes back many years but has always involved the essential concept of hospitality. It all started in 1919, when Oluwaleke Adebayo bought his first hotel. Since then, we’ve led the industry with... 
+                </p>
+                <a href="#"></a>
+                <input type="button" value="Read More">
+              </a>
+            </div>
+        </section>
+            <!-- ACCOMMODATION -->
+
+            <section class="home-grid grid-reverse">
+              <div class="home-grid__img">
+                  <img src="images/accommodation.jpg" alt="Accommodation">
+              </div>
+              <div class="home-grid__text">
+                <p class="info__text--smallTitle">
+                  COMFORTABILITY
+                </p>
+                <p class="info__text--bigTitle">
+                  Accommodation
+                </p>
+                  <p> Each guest room and suite features mordern craftsmanship, 
+                    creating an elegant and romantic aura through hand-painted 
+                    headboards, handcrafted furnishings and original artwork. 
+                    Our hotel offers decadent amenities, providing each guest room 
+                    with high speed Wi-Fi, bottled water, luscious bath amenities, 
+                    nightly turndown service, plush bathrobes and more at no extra charge.</p>
+
+          <a href="rooms.html"><input type="button" value="Check Room Rates">
+          </a>
+
+              </div>
+          </section>
+          <section class="home-grid">
+            <div class="home-grid__img">
+                <img src="images/meals.jpg" alt="Meals">
+            </div>
+            <div class="home-grid__text">
+              <p class="info__text--smallTitle">
+                DELICIOUS MEALS
+              </p>
+              <p class="info__text--bigTitle">
+                Mouth Watery Meals
+              </p>
+              <p>
+                Savor our satisfactory and  mouth-watery food prepared with love and care by our professional chefs. We offer Italian, Mexican, Chinese cuisines and also our Nigerian traditional meals that do makes you feel completely at home. We promise you home away from home experience in our hotel.
+            </p>
+
+            <a href="https://timbu.com/">
+          <input type="button" value="Book Now"></a>
+
+            </div>
+
+        </section>
+        <section class="home-grid grid-reverse">
+          <div class="home-grid__img">
+              <img src="images/facilities_and_services.jpg" alt="Facilities and services">
+          </div>
+          <div class="home-grid__text">
+            <p class="info__text--smallTitle">
+              ACCESSIBILITY
+            </p>
+            <p class="info__text--bigTitle">
+              Facilities And Services
+            </p>
+            <p>
+              We have one of the best facilities in Lagos State for your comfortability and enjoyment. 
+              Facilities ranging from a well equipped gym, a steam room, spa, unisex hair and nair salon 
+              amongst others. These facilities also have professionals waiting to attend to you.
+          </p>
+
+          <a href="facility.html">
+          <input type="button" value="Book Now">
+        </a>
+
+          </div>
+      </section>
+    </div>
+  </section>
+      <section class="white-section">
+        <div class="customers">
+          <p class="info__text--bigTitle">
+          What Our Customers Say
+          </p>
+          <div class="customer-image-container">
+            <img src="images/customer (1).jpg">
+          <img src="images/customer (2).jpg">
+          <img src="images/customer_1.jpg">
+          <img src="images/customer_2.jpg">
+          <img src="images/customer_3.jpg">
+          </div>
+          
+         <p> My experience in delight hotels was amazing. From the <br>environment to the meals, it made
+           my vacation more enjoyable.</p>
+          <p class="name">Romoke Odunga</p>
+          
+          
+          <!-- Send a Message -->
+              <div class="message_text">
+                <p class="info__text--bigTitle">
+                    Send A Message
+                </p>
+                <p>Do you want to make enquiries or book one of our amazing services?</p>
+                <p>Our inbox is always open, kindly reach out to us and you will be </p>
+                <p>attended to as soon as we get it. Thank You!</p>
+
+              <a href="contact.html"> <input type="button" class="message_button" value="Contact Us"></a> 
+
+          
+                <!-- <button class="info__button message_button">
+                    
+                </button> -->
+         
+              </div>
+            </div>    
+
+      <!-- footer -->
+      <footer>
+        <section id="inner-footer">
+          <ul>
+            <li>
+              <a href="rooms.html">Rooms</a>
+            </li>
+            <li>
+              <a href="facility.html">Facilities</a>
+            </li>
+            <li>
+              <a href="contact.html">Contact</a>
+            </li>
+          </ul>
+          <p>Delight Hotels Copyright 2020</p>
+        </section>
+      </footer>
+    </section>
+    <script src="js/scripts.js"></script>
+  </body>
+</html>
+
+---FILE: index.html---
+
+*,
+*::after,
+*::before {
+    margin: 0;
+    padding: 0;
+    box-sizing: inherit;
+}
+html{
+    height: 100%;
+}
+body {
+    box-sizing: border-box;
+    font-family: 'Muli', sans-serif;
+    height: 100%;
+
+
+}
+a,button,input{
+    cursor: pointer;
+}
+
+ul{
+    list-style-type: none;
+}
+a{
+    text-decoration: none;
+}
+---FILE: base-style.css---
+
+nav, #inner-footer{
+    display: flex;
+    justify-content: space-around;
+}
+nav{
+    height: 10vh;
+    width: 100vw;
+}
+#nav-wrapper{
+    position: fixed;
+
+}
+li{
+    display: inline-block;
+    height: 29px;
+}
+.navbar_brand{
+    display: inline-block;
+    padding: 1.3rem 0;
+}
+.site-logo{
+    height: 45px;
+}
+.link_container{
+    padding: 1.5rem 0;
+}
+.link_container li{
+    padding: 0 1.5rem;
+    vertical-align: middle;
+}
+ul li a{
+    text-decoration: none;
+    color: #000;
+    font-size: .9rem;
+}
+
+ul li a:hover{
+   color: #9B51E0;
+}
+
+nav .link_container .current{
+    border-bottom: 2px solid #9B51E0;
+    padding: 0 1.5rem .8rem;
+}
+
+#inner-footer{
+    padding: 2rem 0;
+}
+#inner-footer ul li {
+    padding: 0 2rem;
+}
+@media screen and (max-width:768px) {
+    
+    .line {
+     width:30px;
+     height:3px;
+     background: #000000;
+     margin:5px
+    }
+    nav {
+     position:relative
+    }
+    .hamburger {
+     position:absolute;
+     cursor:pointer;
+     right:5%;
+     top:50%;
+     transform:translate(-5%,-50%);
+     z-index:2
+    }
+    .navbar_brand{
+        position: absolute;
+        top: 9%;
+        left: 5%;
+    }
+    .link_container {
+     position:fixed;
+     background: #ffffff;
+     height:100vh;
+     width:100%;
+     clip-path:circle(100px at 90% -10%);
+     -webkit-clip-path:circle(100px at 90% -10%);
+     transition:all 1s ease-out;
+     opacity: 0;
+    }
+    .link_container.open {
+     clip-path:circle(1000px at 90% -10%);
+     -webkit-clip-path:circle(1000px at 90% -10%);
+     pointer-events:all;
+     opacity: 1;
+    }
+    .link_container li {
+     opacity:0;
+     display: block;
+     margin: 0 auto;
+     width: 50%;
+     text-align: center;
+     margin: 3rem auto;
+    }
+    
+    .link_container li:nth-child(1) {
+     transition:all .5s ease .2s
+    }
+    .link_container li:nth-child(2) {
+     transition:all .5s ease .4s
+    }
+    .link_container li:nth-child(3) {
+     transition:all .5s ease .6s
+    }
+    li.fade {
+     opacity:1
+    }
+    #inner-footer{
+        flex-flow: column;
+        text-align: center;
+
+    }
+    #inner-footer p{
+        padding: 2rem 0;
+    } 
+   }
+   
+   
+---FILE: navigations.css---
+
+
+.facility-header,.home-header{
+    position: relative;
+    height: 100%;
+
+}
+.facility-image,.home-image{
+    width: 100%;
+    display: block;
+    height: 100vh;
+    margin: 0 auto;
+}
+.nav-container{
+    position: absolute;
+        z-index: 999;
+        margin: 0 auto;
+        left: 0;
+        right: 0;        
+        top: 0%; 
+        color: #fff;  
+        
+}
+.play-button{
+  position: absolute;
+        margin: 0 auto;
+        left: 0;
+        right: 0;        
+        text-align: center;
+        top: 40%; 
+        font-family: Arial,sans-serif;
+        color: #fff;
+        width: 60%; 
+}
+
+.line{
+    background-color: #ffffff;
+  }
+.book-btn{
+    background-color: #9B51E0;
+    border: none;
+    padding: .8rem 1.2rem;
+    display: inline-block;
+    margin-left: 1.4rem;
+}
+.book-btn:hover{
+    transition: .5s;
+    border: 1px solid var(--white);
+}
+.center-text{
+    position: absolute;
+        margin: 0 auto;
+        left: 0;
+        right: 0;        
+        top: 40%; 
+        color: #fff;
+}
+.center-text p:nth-child(1){
+    font-size: 4em;
+    text-align: center;
+    font-weight: bold;
+}
+.center-text p:nth-child(2){
+    font-size: 1.5em;
+    text-align: center;
+    line-height: 2.5rem;
+    margin: 3rem 18rem 0 18rem;
+
+}
+.center-text button {
+  width: 20%;
+  height: 50px;
+  margin: 8% 40% 5% 40%;
+  border: 2px solid var(--white);
+  background: transparent;
+  color: var(--white);
+  font-size: 1.2em;
+  text-transform: uppercase;
+}
+.center-text button:hover {
+  background-color: var(--white);
+  color: var(--black);
+  transition: 0.8s;
+  cursor: pointer;
+}
+.link_container a {
+  color: #fff;
+}
+
+@media screen and (max-width: 1340px) and (min-width: 1100px) {
+  .center-text {
+    top: 25%;
+  }
+}
+@media screen and (max-width: 1099px) and (min-width: 769px) {
+  .center-text {
+    top: 30%;
+  }
+  .center-text p:nth-child(1) {
+    font-size: 3.3em;
+  }
+  .center-text p:nth-child(2) {
+    width: 65%;
+    margin: 2.3rem auto 2rem;
+  }
+}
+@media screen and (max-width: 768px) and (min-width:630px) {
+  .link_container {
+    background-color: #565551;
+  }
+  .center-text {
+    top: 40%;
+  }
+  .center-text p:nth-child(1) {
+    font-size: 2.9em;
+  }
+  .center-text p:nth-child(2) {
+    width: 75%;
+    margin: 1.5rem auto;
+    font-size: 1.5em;
+    line-height: 2rem;
+  }
+}
+@media screen and (max-width: 629px) and (min-width:500px) {
+  .link_container {
+    background-color: #565551;
+  }
+  .center-text {
+    top: 36%;
+  }
+  .center-text p:nth-child(1) {
+    font-size: 2.3em;
+  }
+  .center-text p:nth-child(2) {
+    width: 80%;
+    margin: 1rem auto 1.5rem;
+    font-size: 1.5em;
+    line-height: rem;
+  }
+  .center-text button {
+    margin: 0.8rem auto 0;
+    display: block;
+    font-size: 0.9rem;
+    width: 25%;
+    height: 30px;
+  }
+}
+
+
+@media screen and (max-width:510px) {
+    .link_container{
+        background-color: #565551;
+    }
+    .center-text{
+        top: 35%; 
+}
+.center-text p:nth-child(1){
+
+    font-size: 1.6em;
+  }
+  .center-text p:nth-child(2) {
+    width: 85%;
+    margin: 2rem auto;
+    font-size: 1.2rem;
+    line-height: 1.7rem;
+  }
+  .center-text button {
+    margin: 0 auto ;
+    display: block;
+    font-size: 0.9rem;
+    width: 25%;
+    height: 30px;
+  }
+} 
+    
+    
+---FILE: header.css---
+
+
+:root{
+    --purple: #9B51E0;
+    --white: #FFFFFF;
+    --black: #333333;
+}
+
+/* INFO SECTIONS: ACCOMMODATION, FACILITIES , etc */
+
+#home-wrapper{
+  background-color: #efefef;
+
+}
+#nav-wrapper{
+  background-color:rgba(72, 86, 95, 0.472);
+}
+  .info-container{
+    width: 85%;
+  margin: 0 auto;
+  padding: 4rem 0;
+  }
+  .home-grid {
+    display:flex;
+    flex-flow: row wrap;
+    justify-content: space-between;
+    margin-bottom: 5rem;
+}
+.home-grid__img{
+    flex-basis: 40%;
+    
+}
+.home-grid__img img{
+    max-width: 100%;
+    display: block;
+    height: auto;
+    margin: 0 auto;
+}
+.home-grid__text{
+    flex-basis: 50%;
+    align-self: center;
+}
+
+.info__text--smallTitle {
+
+  font-size: 1.125rem;
+  line-height: 1.4375rem;
+  color: #000000;
+  margin-bottom: 15px;
+}
+
+.info__text--bigTitle {
+  font-size: 2.25rem;
+  line-height: 2.8125rem;
+  line-height: 45px;
+  color: #333333;
+  margin-bottom: 30px;
+}
+
+.grid-reverse{
+  flex-flow: row-reverse;
+}
+input[type="button"] {
+  width: 14rem;
+  height: 3.25rem;
+  left: 51.625rem;
+  top: 95.375rem;
+  background: #9b51e0;
+  border: 1px solid #9b51e0;
+  box-sizing: border-box;
+  display: flex;
+  flex-direction: row;
+  justify-content: center;
+  align-items: center;
+  margin-top: 2.5rem;
+  font-size: 1.125rem;
+  line-height: 2.25rem;
+  color: #ffffff;
+  font-family: 'Muli', sans-serif;
+}
+input[type="button"]:hover  {
+  color: #000;
+  background-color: #fff;
+  border: 1px solid #9B51E0;
+}
+.white-section{
+  background-color: #ffffff;
+}
+.customers {
+  width: 85%;
+margin: 0 auto;
+padding: 2rem 0;
+text-align: center;
+
+}
+.customer-image-container{
+  display: flex;
+  flex-flow: row wrap;
+  justify-content: space-evenly;
+  align-items: center;
+  padding: 2rem;
+}
+.customers > img{
+  max-width: 100%;
+    height: auto;
+}
+.name{
+  padding-top: .8rem;
+  color: blueviolet;
+}
+
+.message_text{
+  margin:2rem auto;
+}
+.message_button{
+  margin-left: auto;
+  margin-right: auto;
+}
+
+.info-container > section {
+  margin: 80px 0;
+}
+
+
+@media only screen and (max-width:900px) {
+  .home-grid{
+      flex-direction: column;
+      margin-bottom: 2rem;
+  }
+  .info__text--smallTitle {
+    margin-bottom: .5rem;
+  }
+  .info__text--bigTitle {
+    font-size: 1.8rem;
+    margin-bottom: .5rem;
+  }
+
+  .home-grid__img {
+      text-align: center;
+      margin-bottom: 2rem; 
+  }
+
+  .home-grid__text {
+      text-align: center;
+      margin-bottom: 2rem;
+  }
+.info__button {
+margin: 2rem auto;
+}
+p{
+  line-height: 1.5rem;
+}
+input[type="button"]{
+  margin: 2rem auto;
+}
+}
+@media(max-width:600px) {
+  .customer-image-container{
+    display: none;
+  }
+  .customer_text{
+    width: 60%;
+  }
+}
+@media (max-width:768px){
+.book-btn{
+  display: none;
+}
+}
+---FILE: index.css---
+
+const navSlide = () => {
+    const burger = document.querySelector('.burger');
+    const nav = document.querySelector('.nav-links');
+    const navLinks = document.querySelectorAll('.nav-links li');
+    
+    burger.addEventListener('click', () => {
+        // toggle Nav
+        nav.classList.toggle('nav-active');
+
+        // animate links
+        navLinks.forEach((link, index) => {
+            if (link.style.animation) {
+                link.style.animation = ''
+            } else {
+                link.style.animation = `navLinkFade 0.5s ease forwards ${index / 7 + 1.2}s`
+            }
+    });
+    // burger animation
+    burger.classList.toggle('toggle');
+
+    });
+}
+
+navSlide();
+---FILE: navbar.js---
+

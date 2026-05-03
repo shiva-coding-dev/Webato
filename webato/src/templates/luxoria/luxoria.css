@@ -1,0 +1,330 @@
+@import url('https://fonts.googleapis.com/css2?family=Muli:wght@300;400&display=swap');
+
+/* Ported from Hotel Moe */
+
+/* Base Style */
+.luxoria-wrapper *,
+.luxoria-wrapper *::after,
+.luxoria-wrapper *::before {
+    margin: 0;
+    padding: 0;
+    box-sizing: inherit;
+}
+
+.luxoria-wrapper {
+    box-sizing: border-box;
+    font-family: 'Muli', sans-serif;
+    /* height: 100%; conflicts with main layout, handled by container */
+}
+
+.luxoria-wrapper a,
+.luxoria-wrapper button,
+.luxoria-wrapper input {
+    cursor: pointer;
+}
+
+.luxoria-wrapper ul {
+    list-style-type: none;
+}
+
+.luxoria-wrapper a {
+    text-decoration: none;
+}
+
+/* Navigations */
+.luxoria-wrapper nav,
+.luxoria-wrapper #inner-footer {
+    display: flex;
+    justify-content: space-around;
+}
+
+.luxoria-wrapper nav {
+    height: 10vh;
+    width: 100%;
+}
+
+.luxoria-wrapper #nav-wrapper {
+    position: absolute;
+    width: 100%;
+    z-index: 1000;
+}
+
+.luxoria-wrapper li {
+    display: inline-block;
+    height: 29px;
+}
+
+.luxoria-wrapper .navbar_brand {
+    display: inline-block;
+    padding: 1.3rem 0;
+}
+
+.luxoria-wrapper .site-logo {
+    height: 45px;
+}
+
+.luxoria-wrapper .link_container {
+    padding: 1.5rem 0;
+}
+
+.luxoria-wrapper .link_container li {
+    padding: 0 1.5rem;
+    vertical-align: middle;
+}
+
+.luxoria-wrapper ul li a {
+    text-decoration: none;
+    color: #fff;
+    font-size: .9rem;
+}
+
+.luxoria-wrapper ul li a:hover {
+    color: #9B51E0;
+}
+
+.luxoria-wrapper #inner-footer {
+    padding: 2rem 0;
+}
+
+.luxoria-wrapper #inner-footer ul li {
+    padding: 0 2rem;
+}
+
+
+/* Header CSS */
+.luxoria-wrapper .facility-header,
+.luxoria-wrapper .home-header {
+    position: relative;
+    height: 100vh;
+}
+
+.luxoria-wrapper .facility-image,
+.luxoria-wrapper .home-image {
+    width: 100%;
+    display: block;
+    height: 100vh;
+    object-fit: cover;
+    margin: 0 auto;
+}
+
+.luxoria-wrapper .nav-container {
+    position: absolute;
+    z-index: 999;
+    margin: 0 auto;
+    left: 0;
+    right: 0;
+    top: 0%;
+    color: #fff;
+}
+
+.luxoria-wrapper .book-btn {
+    background-color: #9B51E0;
+    border: none;
+    padding: 0.8rem 1.2rem;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    margin-left: 1.4rem;
+    white-space: nowrap;
+    height: auto;
+    min-width: 120px;
+}
+
+.luxoria-wrapper .book-btn a {
+    color: white;
+}
+
+.luxoria-wrapper .book-btn:hover {
+    transition: .5s;
+    border: 1px solid #FFFFFF;
+}
+
+.luxoria-wrapper .center-text {
+    position: absolute;
+    margin: 0 auto;
+    left: 0;
+    right: 0;
+    top: 40%;
+    color: #fff;
+    text-align: center;
+}
+
+.luxoria-wrapper .center-text p:nth-child(1) {
+    font-size: 4em;
+    font-weight: bold;
+}
+
+.luxoria-wrapper .center-text p:nth-child(2) {
+    font-size: 1.5em;
+    line-height: 2.5rem;
+    margin: 3rem auto;
+    max-width: 800px;
+}
+
+.luxoria-wrapper .center-text button {
+    width: 200px;
+    height: 50px;
+    margin: 20px auto;
+    border: 2px solid #FFFFFF;
+    background: transparent;
+    color: #FFFFFF;
+    font-size: 1.2em;
+    text-transform: uppercase;
+}
+
+.luxoria-wrapper .center-text button:hover {
+    background-color: #FFFFFF;
+    color: #333333;
+    transition: 0.8s;
+    cursor: pointer;
+}
+
+/* Index CSS */
+.luxoria-wrapper #home-wrapper {
+    background-color: #efefef;
+}
+
+.luxoria-wrapper .info-container {
+    width: 85%;
+    margin: 0 auto;
+    padding: 4rem 0;
+}
+
+.luxoria-wrapper .home-grid {
+    display: flex;
+    flex-flow: row wrap;
+    justify-content: space-between;
+    margin-bottom: 5rem;
+}
+
+.luxoria-wrapper .home-grid__img {
+    flex-basis: 40%;
+}
+
+.luxoria-wrapper .home-grid__img img {
+    max-width: 100%;
+    display: block;
+    height: auto;
+    margin: 0 auto;
+}
+
+.luxoria-wrapper .home-grid__text {
+    flex-basis: 50%;
+    align-self: center;
+}
+
+.luxoria-wrapper .info__text--smallTitle {
+    font-size: 1.125rem;
+    line-height: 1.4375rem;
+    color: #000000;
+    margin-bottom: 15px;
+}
+
+.luxoria-wrapper .info__text--bigTitle {
+    font-size: 2.25rem;
+    line-height: 45px;
+    color: #333333;
+    margin-bottom: 30px;
+}
+
+.luxoria-wrapper .grid-reverse {
+    flex-flow: row-reverse;
+}
+
+.luxoria-wrapper input[type="button"] {
+    width: 14rem;
+    height: 3.25rem;
+    background: #9b51e0;
+    border: 1px solid #9b51e0;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-size: 1.125rem;
+    color: #ffffff;
+    margin-top: 1rem;
+}
+
+.luxoria-wrapper .white-section {
+    background-color: #ffffff;
+    padding: 2rem 0;
+}
+
+.luxoria-wrapper .customers {
+    width: 85%;
+    margin: 0 auto;
+    text-align: center;
+}
+
+.luxoria-wrapper .customer-image-container {
+    display: flex;
+    flex-flow: row wrap;
+    justify-content: space-evenly;
+    align-items: center;
+    padding: 2rem;
+}
+
+.luxoria-wrapper .customers>img {
+    max-width: 100%;
+    height: auto;
+}
+
+.luxoria-wrapper .name {
+    padding-top: .8rem;
+    color: blueviolet;
+}
+
+/* Responsive adjustments */
+@media screen and (max-width: 768px) {
+    .luxoria-wrapper nav {
+        position: relative;
+    }
+
+    .luxoria-wrapper .link_container {
+        display: none;
+        /* simple hide for mobile for now if no JS toggle */
+    }
+
+    .luxoria-wrapper .link_container.open {
+        display: flex;
+        flex-direction: column;
+        position: absolute;
+        top: 100%;
+        left: 0;
+        width: 100%;
+        background-color: #fff;
+        padding: 20px;
+    }
+
+    .luxoria-wrapper .link_container.open li a {
+        color: #000;
+        display: block;
+        padding: 10px 0;
+    }
+
+    .luxoria-wrapper .home-grid {
+        flex-direction: column;
+    }
+
+    .luxoria-wrapper .center-text p:nth-child(1) {
+        font-size: 2.5em;
+    }
+
+    .luxoria-wrapper .center-text p:nth-child(2) {
+        font-size: 1.1em;
+        width: 90%;
+    }
+
+    /* Hamburger */
+    .luxoria-wrapper .hamburger {
+        display: block;
+        cursor: pointer;
+    }
+
+    .luxoria-wrapper .line {
+        width: 30px;
+        height: 3px;
+        background: #fff;
+        /* White for header */
+        margin: 5px;
+    }
+}

@@ -111,6 +111,7 @@ function Businesses() {
                 onHoverEnd={() => setHovered(null)}
                 animate={{ flex: getFlexValue("hotels") }}
                 transition={{ type: "spring", stiffness: 200, damping: 25 }}
+                onClick={() => navigate("/hotels")}
             >
                 <div className="absolute inset-0 bg-green-50/50 opacity-0 group-hover:opacity-100 transition-opacity duration-500" />
 

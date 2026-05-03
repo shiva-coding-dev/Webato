@@ -19,7 +19,7 @@ const templates: Template[] = [
         link: "/templates/grilli",
         isReal: true
     },
-    { id: 2, title: "Bistro Modern", category: "Casual", image: "https://images.unsplash.com/photo-1559339352-11d035aa65de?q=80&w=2874&auto=format&fit=crop" },
+    { id: 2, title: "Vellora", category: "Casual", image: "https://images.unsplash.com/photo-1559339352-11d035aa65de?q=80&w=2874&auto=format&fit=crop", link: "/templates/vellora", isReal: true },
     { id: 3, title: "Sushi Zen", category: "Japanese", image: "https://images.unsplash.com/photo-1579871494447-9811cf80d66c?q=80&w=2940&auto=format&fit=crop" },
     { id: 4, title: "Urban Café", category: "Coffee & Brunch", image: "https://images.unsplash.com/photo-1554118811-1e0d58224f24?q=80&w=2894&auto=format&fit=crop" },
     { id: 5, title: "La Pizza", category: "Italian", image: "https://images.unsplash.com/photo-1551183053-bf91a1d81141?q=80&w=2932&auto=format&fit=crop" },
